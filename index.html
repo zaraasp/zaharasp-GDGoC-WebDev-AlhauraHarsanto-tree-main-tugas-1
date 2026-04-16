@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Register · GDGoC ITS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="auth-page">
+        <header class="auth-brand">
+            <p class="auth-brand-title">GDGoC ITS</p>
+            <p class="auth-brand-sub">Web Foundations · Access</p>
+        </header>
+        <div class="palette-decoration" aria-hidden="true">
+            <span class="palette-dot dot-1"></span>
+            <span class="palette-dot dot-2"></span>
+            <span class="palette-dot dot-3"></span>
+        </div>
+        <main class="auth-container">
+            <section class="auth-card login-card">
+                <p class="card-kicker">Welcome Back</p>
+                <h1>Login</h1>
+                <p class="card-description">Sign in to continue your learning journey.</p>
+
+                <form class="form form-login">
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+                        <input id="login-email" name="login-email" type="email" placeholder="you@email.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input id="login-password" name="login-password" type="password" placeholder="Enter your password" required />
+                    </div>
+                    <button type="submit" class="btn-primary">Login</button>
+                </form>
+                <p class="helper-text">Forgot password? <a href="#">Reset it here</a></p>
+            </section>
+
+            <section class="auth-card register-card">
+                <p class="card-kicker">New Here?</p>
+                <h2>Create Account</h2>
+                <p class="card-description">Create your account in a few easy steps.</p>
+
+                <form id="registration-form" class="form form-register">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input id="name" name="name" type="text" placeholder="Enter your name" required />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input id="email" name="email" type="email" placeholder="you@email.com" required />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="level">Experience Level</label>
+                        <select id="level" name="level">
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group form-group-inline">
+                        <label class="checkbox-label" for="join-wa">
+                            <input id="join-wa" name="join-wa" type="checkbox" />
+                            <span class="checkbox-custom"></span>
+                            Join WhatsApp updates
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Create Account</button>
+
+                    <p id="error-message" class="message error"></p>
+                    <p id="success-message" class="message success"></p>
+                </form>
+
+                <div class="participants-section">
+                    <p class="helper-text helper-muted">Recently registered</p>
+                    <ul id="participants-list" class="participants-list">
+                        <li class="empty-state">No participants yet. Be the first!</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
